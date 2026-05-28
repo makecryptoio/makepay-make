@@ -1,0 +1,51 @@
+[
+  {
+    "name": "method",
+    "type": "select",
+    "label": "Method",
+    "required": true,
+    "default": "GET",
+    "options": [
+      {
+        "label": "GET",
+        "value": "GET"
+      },
+      {
+        "label": "POST",
+        "value": "POST"
+      },
+      {
+        "label": "PUT",
+        "value": "PUT"
+      },
+      {
+        "label": "PATCH",
+        "value": "PATCH"
+      },
+      {
+        "label": "DELETE",
+        "value": "DELETE"
+      }
+    ]
+  },
+  {
+    "name": "path",
+    "type": "text",
+    "label": "Path",
+    "required": true,
+    "default": "/api/partner/v1/makepay/settings",
+    "help": "Use a MakePay partner API path beginning with /api/partner/v1/makepay/."
+  },
+  {
+    "name": "query",
+    "type": "json",
+    "label": "Query string",
+    "default": "{}"
+  },
+  {
+    "name": "body",
+    "type": "json",
+    "label": "Request body",
+    "default": "{}"
+  }
+]

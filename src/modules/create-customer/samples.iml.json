@@ -1,0 +1,8 @@
+{
+  "customer": {
+    "id": "cus_123",
+    "email": "buyer@example.com",
+    "name": "Example Buyer",
+    "clientId": "client_123"
+  }
+}

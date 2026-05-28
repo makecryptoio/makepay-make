@@ -1,0 +1,14 @@
+{
+  "url": "/api/partner/v1/makepay/customers",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "email": "{{parameters.email}}",
+    "customerEmail": "{{parameters.customerEmail}}",
+    "name": "{{parameters.name}}",
+    "clientId": "{{parameters.clientId}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

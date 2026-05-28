@@ -1,0 +1,15 @@
+{
+  "name": "makepay-make",
+  "version": "0.1.0",
+  "description": "Make.com custom app source package for MakePay payment links, customers, bookkeeping, and webhook request automation.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {}
+}

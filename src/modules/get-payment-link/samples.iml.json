@@ -1,0 +1,9 @@
+{
+  "paymentLink": {
+    "uid": "pay_123",
+    "status": "paid",
+    "publicUrl": "https://makepay.io/payment/pay_123",
+    "amount": "129.99",
+    "currency": "USDT"
+  }
+}

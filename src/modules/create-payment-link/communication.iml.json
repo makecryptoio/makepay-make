@@ -1,0 +1,26 @@
+{
+  "url": "/api/partner/v1/makepay/payment-links",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "status": "{{ifempty(parameters.status, 'active')}}",
+    "sendPaymentRequestEmail": "{{parameters.sendPaymentRequestEmail}}",
+    "payload": {
+      "title": "{{parameters.title}}",
+      "description": "{{parameters.description}}",
+      "amount": "{{parameters.amount}}",
+      "currency": "{{parameters.currency}}",
+      "asset": "{{parameters.asset}}",
+      "orderId": "{{parameters.orderId}}",
+      "merchantOrderId": "{{parameters.merchantOrderId}}",
+      "customerEmail": "{{parameters.customerEmail}}",
+      "clientId": "{{parameters.clientId}}",
+      "returnUrl": "{{parameters.returnUrl}}",
+      "successUrl": "{{parameters.successUrl}}",
+      "failureUrl": "{{parameters.failureUrl}}"
+    }
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

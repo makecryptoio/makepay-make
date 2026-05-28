@@ -1,0 +1,10 @@
+[
+  {
+    "name": "limit",
+    "type": "uinteger",
+    "label": "Limit",
+    "required": true,
+    "default": 25,
+    "help": "Maximum number of webhook request records Make should inspect in one polling cycle."
+  }
+]

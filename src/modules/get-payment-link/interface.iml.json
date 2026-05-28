@@ -1,0 +1,34 @@
+[
+  {
+    "name": "paymentLink",
+    "type": "collection",
+    "label": "Payment link",
+    "spec": [
+      {
+        "name": "uid",
+        "type": "text",
+        "label": "Payment link UID"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "label": "Status"
+      },
+      {
+        "name": "publicUrl",
+        "type": "url",
+        "label": "Public URL"
+      },
+      {
+        "name": "amount",
+        "type": "text",
+        "label": "Amount"
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "label": "Currency"
+      }
+    ]
+  }
+]

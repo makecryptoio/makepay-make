@@ -1,0 +1,116 @@
+{
+  "fileVersion": 1,
+  "generalCodeFiles": {
+    "base": "src/base.iml.json",
+    "common": null,
+    "readme": "README.md",
+    "groups": "src/groups.iml.json"
+  },
+  "components": {
+    "connection": {
+      "makepay-api-key": {
+        "label": "MakePay API Key",
+        "connectionType": "basic",
+        "codeFiles": {
+          "communication": "src/connections/api-key/communication.iml.json",
+          "params": "src/connections/api-key/parameters.iml.json",
+          "common": null
+        }
+      }
+    },
+    "module": {
+      "createPaymentLink": {
+        "label": "Create Payment Link",
+        "moduleType": "action",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/create-payment-link/communication.iml.json",
+          "params": "src/modules/create-payment-link/parameters.iml.json",
+          "interface": "src/modules/create-payment-link/interface.iml.json",
+          "samples": "src/modules/create-payment-link/samples.iml.json"
+        }
+      },
+      "createCustomer": {
+        "label": "Create or Update Customer",
+        "moduleType": "action",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/create-customer/communication.iml.json",
+          "params": "src/modules/create-customer/parameters.iml.json",
+          "interface": "src/modules/create-customer/interface.iml.json",
+          "samples": "src/modules/create-customer/samples.iml.json"
+        }
+      },
+      "createBookkeepingInvoice": {
+        "label": "Create Bookkeeping Invoice",
+        "moduleType": "action",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/create-bookkeeping-invoice/communication.iml.json",
+          "params": "src/modules/create-bookkeeping-invoice/parameters.iml.json",
+          "interface": "src/modules/create-bookkeeping-invoice/interface.iml.json",
+          "samples": "src/modules/create-bookkeeping-invoice/samples.iml.json"
+        }
+      },
+      "createInvoicePaymentLink": {
+        "label": "Create Invoice Payment Link",
+        "moduleType": "action",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/create-invoice-payment-link/communication.iml.json",
+          "params": "src/modules/create-invoice-payment-link/parameters.iml.json",
+          "interface": "src/modules/create-invoice-payment-link/interface.iml.json",
+          "samples": "src/modules/create-invoice-payment-link/samples.iml.json"
+        }
+      },
+      "getPaymentLink": {
+        "label": "Get Payment Link",
+        "moduleType": "action",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/get-payment-link/communication.iml.json",
+          "params": "src/modules/get-payment-link/parameters.iml.json",
+          "interface": "src/modules/get-payment-link/interface.iml.json",
+          "samples": "src/modules/get-payment-link/samples.iml.json"
+        }
+      },
+      "watchPaymentLinks": {
+        "label": "Watch Payment Links",
+        "moduleType": "trigger",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/watch-payment-links/communication.iml.json",
+          "params": "src/modules/watch-payment-links/parameters.iml.json",
+          "interface": "src/modules/watch-payment-links/interface.iml.json",
+          "samples": "src/modules/watch-payment-links/samples.iml.json"
+        }
+      },
+      "watchWebhookRequests": {
+        "label": "Watch Webhook Requests",
+        "moduleType": "trigger",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/watch-webhook-requests/communication.iml.json",
+          "params": "src/modules/watch-webhook-requests/parameters.iml.json",
+          "interface": "src/modules/watch-webhook-requests/interface.iml.json",
+          "samples": "src/modules/watch-webhook-requests/samples.iml.json"
+        }
+      },
+      "makeApiCall": {
+        "label": "Make an API Call",
+        "moduleType": "universal",
+        "connection": "makepay-api-key",
+        "codeFiles": {
+          "communication": "src/modules/make-api-call/communication.iml.json",
+          "params": "src/modules/make-api-call/parameters.iml.json",
+          "interface": "src/modules/make-api-call/interface.iml.json",
+          "samples": "src/modules/make-api-call/samples.iml.json"
+        }
+      }
+    },
+    "function": {},
+    "rpc": {},
+    "webhook": {}
+  },
+  "origins": []
+}

@@ -1,0 +1,7 @@
+{
+  "url": "/api/partner/v1/makepay/payment-links/{{encodeURL(parameters.uid)}}",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "name": "uid",
+    "type": "text",
+    "label": "Payment link UID",
+    "required": true
+  }
+]

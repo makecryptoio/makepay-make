@@ -1,0 +1,37 @@
+[
+  {
+    "name": "invoiceNumber",
+    "type": "text",
+    "label": "Invoice number"
+  },
+  {
+    "name": "customerEmail",
+    "type": "email",
+    "label": "Customer email"
+  },
+  {
+    "name": "customerName",
+    "type": "text",
+    "label": "Customer name"
+  },
+  {
+    "name": "amount",
+    "type": "text",
+    "label": "Amount"
+  },
+  {
+    "name": "currency",
+    "type": "text",
+    "label": "Currency"
+  },
+  {
+    "name": "dueDate",
+    "type": "date",
+    "label": "Due date"
+  },
+  {
+    "name": "description",
+    "type": "text",
+    "label": "Description"
+  }
+]

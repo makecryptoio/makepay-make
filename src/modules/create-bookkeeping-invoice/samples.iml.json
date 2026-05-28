@@ -1,0 +1,9 @@
+{
+  "invoice": {
+    "id": "inv_123",
+    "invoiceNumber": "INV-1042",
+    "amount": "129.99",
+    "currency": "USDT",
+    "status": "draft"
+  }
+}

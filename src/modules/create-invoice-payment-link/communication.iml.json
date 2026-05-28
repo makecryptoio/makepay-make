@@ -1,0 +1,11 @@
+{
+  "url": "/api/partner/v1/makepay/bookkeeping/invoices/{{encodeURL(parameters.invoiceId)}}/payment-link",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "sendPaymentRequestEmail": "{{parameters.sendPaymentRequestEmail}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

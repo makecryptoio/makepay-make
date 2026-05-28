@@ -1,0 +1,18 @@
+{
+  "url": "/api/partner/v1/makepay/payment-links",
+  "method": "GET",
+  "qs": {
+    "limit": "{{min(100, parameters.limit)}}",
+    "status": "{{parameters.status}}"
+  },
+  "response": {
+    "limit": "{{parameters.limit}}",
+    "iterate": "{{body.paymentLinks}}",
+    "output": "{{item}}",
+    "trigger": {
+      "id": "{{ifempty(item.uid, item.id)}}",
+      "type": "id",
+      "order": "desc"
+    }
+  }
+}

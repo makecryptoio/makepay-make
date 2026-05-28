@@ -1,0 +1,85 @@
+[
+  {
+    "name": "title",
+    "type": "text",
+    "label": "Title",
+    "required": true
+  },
+  {
+    "name": "amount",
+    "type": "text",
+    "label": "Amount"
+  },
+  {
+    "name": "currency",
+    "type": "text",
+    "label": "Currency"
+  },
+  {
+    "name": "asset",
+    "type": "text",
+    "label": "Asset"
+  },
+  {
+    "name": "customerEmail",
+    "type": "email",
+    "label": "Customer email"
+  },
+  {
+    "name": "description",
+    "type": "text",
+    "label": "Description"
+  },
+  {
+    "name": "orderId",
+    "type": "text",
+    "label": "Order ID"
+  },
+  {
+    "name": "merchantOrderId",
+    "type": "text",
+    "label": "Merchant order ID"
+  },
+  {
+    "name": "clientId",
+    "type": "text",
+    "label": "Client ID"
+  },
+  {
+    "name": "returnUrl",
+    "type": "url",
+    "label": "Return URL"
+  },
+  {
+    "name": "successUrl",
+    "type": "url",
+    "label": "Success URL"
+  },
+  {
+    "name": "failureUrl",
+    "type": "url",
+    "label": "Failure URL"
+  },
+  {
+    "name": "status",
+    "type": "select",
+    "label": "Status",
+    "default": "active",
+    "options": [
+      {
+        "label": "Active",
+        "value": "active"
+      },
+      {
+        "label": "Draft",
+        "value": "draft"
+      }
+    ]
+  },
+  {
+    "name": "sendPaymentRequestEmail",
+    "type": "boolean",
+    "label": "Send payment request email",
+    "default": false
+  }
+]

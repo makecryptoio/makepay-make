@@ -1,0 +1,33 @@
+[
+  {
+    "name": "status",
+    "type": "select",
+    "label": "Status filter",
+    "options": [
+      {
+        "label": "Active",
+        "value": "active"
+      },
+      {
+        "label": "Paid",
+        "value": "paid"
+      },
+      {
+        "label": "Failed",
+        "value": "failed"
+      },
+      {
+        "label": "Expired",
+        "value": "expired"
+      }
+    ]
+  },
+  {
+    "name": "limit",
+    "type": "uinteger",
+    "label": "Limit",
+    "required": true,
+    "default": 25,
+    "help": "Maximum number of records Make should inspect in one polling cycle."
+  }
+]

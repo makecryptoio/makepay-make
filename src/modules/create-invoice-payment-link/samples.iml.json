@@ -1,0 +1,8 @@
+{
+  "paymentLink": {
+    "uid": "pay_123",
+    "publicUrl": "https://makepay.io/payment/pay_123",
+    "checkoutUrl": "https://makepay.io/payment/pay_123",
+    "status": "active"
+  }
+}

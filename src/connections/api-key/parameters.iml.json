@@ -1,0 +1,25 @@
+[
+  {
+    "name": "keyId",
+    "type": "text",
+    "label": "MakePay Key ID",
+    "required": true,
+    "editable": true
+  },
+  {
+    "name": "keySecret",
+    "type": "password",
+    "label": "MakePay Key Secret",
+    "required": true,
+    "editable": true
+  },
+  {
+    "name": "baseUrl",
+    "type": "url",
+    "label": "MakePay Partner API Base URL",
+    "required": true,
+    "editable": true,
+    "default": "https://www.makecrypto.io",
+    "help": "Use the default unless MakePay support provides a different partner API host."
+  }
+]

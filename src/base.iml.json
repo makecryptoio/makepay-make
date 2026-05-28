@@ -1,0 +1,24 @@
+{
+  "baseUrl": "{{connection.baseUrl}}",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "X-MakeCrypto-Key-Id": "{{connection.keyId}}",
+    "X-MakeCrypto-Key-Secret": "{{connection.keySecret}}"
+  },
+  "response": {
+    "valid": "{{statusCode >= 200 && statusCode < 300 && !body.error}}",
+    "error": {
+      "message": "[{{statusCode}}] {{ifempty(body.message, body.error, body.reason, 'MakePay API request failed')}}"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.`X-MakeCrypto-Key-Id`",
+      "request.headers.`X-MakeCrypto-Key-Secret`",
+      "response.request.headers.`X-MakeCrypto-Key-Id`",
+      "response.request.headers.`X-MakeCrypto-Key-Secret`",
+      "connection.keySecret"
+    ]
+  }
+}

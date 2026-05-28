@@ -1,0 +1,29 @@
+[
+  {
+    "name": "paymentLink",
+    "type": "collection",
+    "label": "Payment link",
+    "spec": [
+      {
+        "name": "uid",
+        "type": "text",
+        "label": "Payment link UID"
+      },
+      {
+        "name": "publicUrl",
+        "type": "url",
+        "label": "Public URL"
+      },
+      {
+        "name": "checkoutUrl",
+        "type": "url",
+        "label": "Checkout URL"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "label": "Status"
+      }
+    ]
+  }
+]

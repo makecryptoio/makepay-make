@@ -1,0 +1,34 @@
+[
+  {
+    "name": "invoice",
+    "type": "collection",
+    "label": "Invoice",
+    "spec": [
+      {
+        "name": "id",
+        "type": "text",
+        "label": "Invoice ID"
+      },
+      {
+        "name": "invoiceNumber",
+        "type": "text",
+        "label": "Invoice number"
+      },
+      {
+        "name": "amount",
+        "type": "text",
+        "label": "Amount"
+      },
+      {
+        "name": "currency",
+        "type": "text",
+        "label": "Currency"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "label": "Status"
+      }
+    ]
+  }
+]

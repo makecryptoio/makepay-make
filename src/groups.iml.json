@@ -1,0 +1,14 @@
+[
+  {
+    "name": "commerce",
+    "label": "Commerce"
+  },
+  {
+    "name": "bookkeeping",
+    "label": "Bookkeeping"
+  },
+  {
+    "name": "operations",
+    "label": "Operations"
+  }
+]

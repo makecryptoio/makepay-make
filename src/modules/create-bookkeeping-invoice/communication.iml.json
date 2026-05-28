@@ -1,0 +1,17 @@
+{
+  "url": "/api/partner/v1/makepay/bookkeeping/invoices",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "invoiceNumber": "{{parameters.invoiceNumber}}",
+    "customerEmail": "{{parameters.customerEmail}}",
+    "customerName": "{{parameters.customerName}}",
+    "amount": "{{parameters.amount}}",
+    "currency": "{{parameters.currency}}",
+    "dueDate": "{{parameters.dueDate}}",
+    "description": "{{parameters.description}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

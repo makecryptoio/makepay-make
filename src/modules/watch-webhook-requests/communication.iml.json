@@ -1,0 +1,17 @@
+{
+  "url": "/api/partner/v1/makepay/webhook-requests",
+  "method": "GET",
+  "qs": {
+    "limit": "{{min(100, parameters.limit)}}"
+  },
+  "response": {
+    "limit": "{{parameters.limit}}",
+    "iterate": "{{ifempty(body.webhookRequests, body.items, body.data)}}",
+    "output": "{{item}}",
+    "trigger": {
+      "id": "{{ifempty(item.id, item.uid, item.requestId)}}",
+      "type": "id",
+      "order": "desc"
+    }
+  }
+}

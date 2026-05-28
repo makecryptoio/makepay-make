@@ -1,0 +1,29 @@
+[
+  {
+    "name": "customer",
+    "type": "collection",
+    "label": "Customer",
+    "spec": [
+      {
+        "name": "id",
+        "type": "text",
+        "label": "Customer ID"
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "label": "Email"
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "label": "Name"
+      },
+      {
+        "name": "clientId",
+        "type": "text",
+        "label": "Client ID"
+      }
+    ]
+  }
+]

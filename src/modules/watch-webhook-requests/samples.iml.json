@@ -1,0 +1,7 @@
+{
+  "id": "whr_123",
+  "eventType": "payment.paid",
+  "status": "delivered",
+  "url": "https://merchant.example/webhooks/makepay",
+  "createdAt": "2026-01-01T12:00:00.000Z"
+}

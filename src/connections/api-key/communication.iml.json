@@ -1,0 +1,32 @@
+{
+  "url": "{{parameters.baseUrl}}/api/partner/v1/makepay/settings",
+  "method": "GET",
+  "headers": {
+    "Accept": "application/json",
+    "X-MakeCrypto-Key-Id": "{{parameters.keyId}}",
+    "X-MakeCrypto-Key-Secret": "{{parameters.keySecret}}"
+  },
+  "response": {
+    "valid": "{{statusCode >= 200 && statusCode < 300 && !body.error}}",
+    "metadata": {
+      "type": "text",
+      "value": "{{parameters.keyId}}"
+    },
+    "data": {
+      "keyId": "{{parameters.keyId}}",
+      "keySecret": "{{parameters.keySecret}}",
+      "baseUrl": "{{parameters.baseUrl}}"
+    },
+    "error": {
+      "message": "[{{statusCode}}] {{ifempty(body.message, body.error, body.reason, 'Could not connect to MakePay')}}"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.`X-MakeCrypto-Key-Id`",
+      "request.headers.`X-MakeCrypto-Key-Secret`",
+      "parameters.keySecret",
+      "response.request.headers.`X-MakeCrypto-Key-Secret`"
+    ]
+  }
+}

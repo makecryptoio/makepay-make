@@ -1,0 +1,53 @@
+[
+  {
+    "condition": "{{parameters.method = 'GET'}}",
+    "url": "{{parameters.path}}",
+    "method": "GET",
+    "qs": "{{parameters.query}}",
+    "response": {
+      "output": "{{body}}"
+    }
+  },
+  {
+    "condition": "{{parameters.method = 'POST'}}",
+    "url": "{{parameters.path}}",
+    "method": "POST",
+    "qs": "{{parameters.query}}",
+    "type": "json",
+    "body": "{{parameters.body}}",
+    "response": {
+      "output": "{{body}}"
+    }
+  },
+  {
+    "condition": "{{parameters.method = 'PUT'}}",
+    "url": "{{parameters.path}}",
+    "method": "PUT",
+    "qs": "{{parameters.query}}",
+    "type": "json",
+    "body": "{{parameters.body}}",
+    "response": {
+      "output": "{{body}}"
+    }
+  },
+  {
+    "condition": "{{parameters.method = 'PATCH'}}",
+    "url": "{{parameters.path}}",
+    "method": "PATCH",
+    "qs": "{{parameters.query}}",
+    "type": "json",
+    "body": "{{parameters.body}}",
+    "response": {
+      "output": "{{body}}"
+    }
+  },
+  {
+    "condition": "{{parameters.method = 'DELETE'}}",
+    "url": "{{parameters.path}}",
+    "method": "DELETE",
+    "qs": "{{parameters.query}}",
+    "response": {
+      "output": "{{body}}"
+    }
+  }
+]

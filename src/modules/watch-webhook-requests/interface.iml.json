@@ -1,0 +1,27 @@
+[
+  {
+    "name": "id",
+    "type": "text",
+    "label": "Request ID"
+  },
+  {
+    "name": "eventType",
+    "type": "text",
+    "label": "Event type"
+  },
+  {
+    "name": "status",
+    "type": "text",
+    "label": "Status"
+  },
+  {
+    "name": "url",
+    "type": "url",
+    "label": "URL"
+  },
+  {
+    "name": "createdAt",
+    "type": "date",
+    "label": "Created at"
+  }
+]

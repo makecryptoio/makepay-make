@@ -1,0 +1,22 @@
+[
+  {
+    "name": "email",
+    "type": "email",
+    "label": "Email"
+  },
+  {
+    "name": "customerEmail",
+    "type": "email",
+    "label": "Customer email"
+  },
+  {
+    "name": "name",
+    "type": "text",
+    "label": "Name"
+  },
+  {
+    "name": "clientId",
+    "type": "text",
+    "label": "Client ID"
+  }
+]
